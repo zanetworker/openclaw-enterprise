@@ -2,7 +2,6 @@
  "repo": "openclaw/openclaw-enterprise",
  "ref": "5df841c5cf75696784fb32a8b670b26f2d82512a",
  "images": [
-  "controller",
-  "runtime"
+  "repository-credentials"
  ]
 }
