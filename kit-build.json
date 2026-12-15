@@ -1,6 +1,6 @@
 {
  "repo": "openclaw/openclaw-enterprise",
- "ref": "568259cece0030530e9c7df7f58e293d00301758",
+ "ref": "2045b64290ef1b771bd5530ed88b718d414086b0",
  "images": [
   "controller",
   "runtime",
